@@ -4,6 +4,8 @@ A collection of independent tools. Each tool lives in its own subfolder and owns
 
 ## Tools
 
+- [Deterministic race replay](race-replay/README.md) — replay named server-side gates to reproduce a lost counter update and compare an atomic increment.
+
 - [Last-byte synchronization](last-byte-synchronization/README.md) — coordinate the completion of HTTP/1.1 requests by withholding and releasing their final body byte. Includes a Python client, an instrumented local demo, and protocol notes.
 - [Market microstructure](market-microstructure/README.md) — one three-part deep dive into order books, options market-maker latency and order flow, and crypto MEV. Includes detailed chapters and three interactive local illustrations.
 
