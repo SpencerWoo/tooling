@@ -25,6 +25,7 @@
     <section id="tools" class="wrap section">
       <div class="section-heading"><p class="eyebrow">01 / THE COLLECTION</p><span class="muted">One tool. Room to grow.</span></div>
       <a class="tool-entry" href="#concept"><span class="tool-number">001</span><div><div class="tags"><span>NETWORKING</span><span>PYTHON · STANDARD LIBRARY</span></div><h2>Last-byte<br>synchronization</h2><p>Stage requests on separate connections, hold back one byte, then release their final bytes close together.</p></div><span class="entry-arrow" aria-hidden="true">↗</span></a>
+      <article class="tool-entry"><div><h2>Deterministic race replay</h2><p>Two HTTP handlers read zero before either writes. A saved schedule reproduces the lost update; an atomic increment preserves both updates under the same schedule.</p><p>This synthetic fixture controls server-side execution with named gates. The Python run reports measured counter values and event order.</p><p><code>python3 race-replay/replay.py</code></p><a href="https://github.com/SpencerWoo/tooling/tree/main/race-replay">Implementation and replay instructions</a></div></article>
       <p class="collection-note">Each tool lives in its own folder with its own implementation, example, and detailed README. This guide connects the concepts.</p>
     </section>
 
