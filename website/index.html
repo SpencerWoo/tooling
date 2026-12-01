@@ -25,6 +25,7 @@
     <section id="tools" class="wrap section">
       <div class="section-heading"><p class="eyebrow">01 / THE COLLECTION</p><span class="muted">One tool. Room to grow.</span></div>
       <a class="tool-entry" href="#concept"><span class="tool-number">001</span><div><div class="tags"><span>NETWORKING</span><span>PYTHON · STANDARD LIBRARY</span></div><h2>Last-byte<br>synchronization</h2><p>Stage requests on separate connections, hold back one byte, then release their final bytes close together.</p></div><span class="entry-arrow" aria-hidden="true">↗</span></a>
+      <article class="tool-entry"><div><h2>Idempotency replay</h2><p>A lost response leaves the client unsure whether its operation committed. Retry a SQLite ledger operation after restarting the server, then send concurrent duplicates with a shared key.</p><p>This synthetic loopback fixture measures committed operations and verifies that a changed payload with the same key receives HTTP 409.</p><p><code>python3 idempotency-replay/replay.py</code></p><a href="https://github.com/SpencerWoo/tooling/tree/main/idempotency-replay">Implementation and replay instructions</a></div></article>
       <p class="collection-note">Each tool lives in its own folder with its own implementation, example, and detailed README. This guide connects the concepts.</p>
     </section>
 
